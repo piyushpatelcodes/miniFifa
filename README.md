@@ -10,12 +10,15 @@
 ![Not AI Generated](https://img.shields.io/badge/AI%20Generated-No-red)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://mini-fifa.vercel.app/)
+
+
 A responsive, currently frontend-only FIFA-inspired score display interface built with **Next.js**, **Tailwind CSS**, and **GSAP**.
 
 This project recreates a dashboard concept **inspired by a design discovered on Dribbble**. Rather than copying the design directly, I rebuilt the interface from scratch by first planning the entire layout in Figma, sourcing my own assets, and implementing every component manually.
 
 > [!NOTE]  
-> Visit Website to See my Animations
+> Visit Website to See my Animations [mini-fifa.vercel.app](https://mini-fifa.vercel.app/) Website is LIVE.
 
 ## [Preview (Inspiration from Dribble)](https://dribbble.com/shots/26877580-FIFA-World-Cup-2026-Stats-Analytics-Hub[)
 - [Inspo Link](https://dribbble.com/shots/26877580-FIFA-World-Cup-2026-Stats-Analytics-Hub)
@@ -26,6 +29,14 @@ This project recreates a dashboard concept **inspired by a design discovered on 
 
 ## MockUp With My Design
 <img width="1536" height="1024" alt="ChatGPT Image Jul 24, 2026, 03_05_02 AM" src="https://github.com/user-attachments/assets/1b3067fb-2876-449e-ba6d-399a3a3206d2" />
+
+## Tablet Screen Size Preview (Completly Responsive)
+- No Layout Breakdowns por Crashes
+<img width="1920" height="2929" alt="miniFIFA-World-Cup-2026-AI-Dashboard-1784843726261" src="https://github.com/user-attachments/assets/ce1facf3-46e3-40b3-b09d-a899b5007405" />
+
+
+> [!TIP]  
+> Visit Website to Mobile View. It's Even Crazier. [mini-fifa.vercel.app](https://mini-fifa.vercel.app/) Website is LIVE.
 
 ---
 
@@ -54,7 +65,7 @@ This project recreates a dashboard concept **inspired by a design discovered on 
 
 ---
 
-## Design Process
+# Design Process
 
 The project was developed by following a structured UI workflow instead of coding directly.
 
