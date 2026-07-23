@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+   /* Fluid spacing tokens */
+  --panel-radius: clamp(18px, 1.4vw, 30px);
+  --panel-padding-x: clamp(14px, 1.2vw, 28px);
+  --panel-padding-y: clamp(12px, 1vw, 24px);
+  --panel-max-width: 620px;
+  --panel-width: clamp(280px, 24vw, 620px);
+  
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Urbanist', Arial, Helvetica, sans-serif;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge legacy */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+
+/* Reusable glass panel for dashboard cards */
+
+.glass-panel {
+  width: 100%;
+  max-width: var(--panel-max-width);
+  border-radius: var(--panel-radius);
+  background: rgb(208 208 208 / 12%);
+  padding: var(--panel-padding-y) var(--panel-padding-x);
+  color: white;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 25%);
+  backdrop-filter: blur(48px);
+}
+
+@media (min-width: 1536px) {
+  .glass-panel {
+    width: var(--panel-width);
+  }
+}
+
+
+/* Responsive table wrapper — scroll only when necessary */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-scroll table {
+  min-width: 280px;
+  width: 100%;
+}
