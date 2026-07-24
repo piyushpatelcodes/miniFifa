@@ -5,8 +5,6 @@ import Image from 'next/image';
 import TeamProgressPill from './ui/TeamProgressPill';
 import { groups } from '../constants/index';
 
-
-
 const teams = [
   {
     id: '1',
@@ -16,7 +14,7 @@ const teams = [
   },
   {
     id: '2',
-name: 'Argentina',
+    name: 'Argentina',
     flag: 'https://flagcdn.com/ar.svg',
     value: 92,
   },
@@ -28,7 +26,7 @@ name: 'Argentina',
   },
   {
     id: '4',
-     name: 'Portugal',
+    name: 'Portugal',
     flag: 'https://flagcdn.com/pt.svg',
     value: 68,
   },
@@ -45,7 +43,7 @@ export default function Prediction() {
 
   return (
     <div className="mt-8 flex flex-col gap-2">
-      <header className="flex flex-wrap gap-2 items-center justify-between">
+      <header className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-[clamp(20px,1.3vw,30px)] font-semibold">AI Predictions</h2>
 
         <button className="group flex cursor-pointer items-center gap-[clamp(6px,0.5vw,12px)] rounded-full bg-gray-400/20 px-[clamp(12px,0.8vw,20px)] py-[clamp(6px,0.45vw,12px)] text-[clamp(11px,0.8vw,15px)] font-medium transition hover:bg-gray-400/30">
@@ -56,7 +54,7 @@ export default function Prediction() {
         </button>
       </header>
       <main className="min-h-[120px] w-full rounded-2xl bg-[#d9d9d9]/10 p-4">
-        <div className="flex flex-wrap gap-2 items-start justify-between">
+        <div className="flex flex-wrap items-start justify-between gap-2">
           <div>
             <h1 className="font-medium capitalize">Qualification probability</h1>
 

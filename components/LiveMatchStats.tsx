@@ -1,5 +1,7 @@
 import { ChevronsLeftRight, Volleyball } from 'lucide-react';
 import Image from 'next/image';
+import { useEffect, useRef } from 'react';
+import { gsap } from 'gsap';
 
 const match = {
   homeTeam: {
@@ -26,9 +28,53 @@ export default function LiveMatchStats() {
   const awayWon = match.awayScore > match.homeScore;
   const draw = match.homeScore === match.awayScore;
 
+  const cardRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      // Text
+      gsap.set('h1, h2, h3, p, span', {
+        opacity: 0,
+        y: 30,
+      });
+
+      // Images
+      gsap.set('[data-flag]', {
+        opacity: 0,
+        scale: 0.7,
+        rotate: -8,
+        transformOrigin: 'center center',
+      });
+
+      gsap.to('h1, h2, h3, p, span', {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        ease: 'power3.out',
+        stagger: 0.04,
+        delay: 4.2,
+      });
+
+      gsap.to('[data-flag]', {
+        opacity: 1,
+        scale: 1,
+        rotate: 0,
+        duration: 0.8,
+        ease: 'back.out(1.7)',
+        stagger: 0.12,
+        delay: 4.35,
+      });
+    }, cardRef);
+
+    return () => ctx.revert();
+  }, []);
+
   return (
-    <div className="glass-panel relative flex h-auto flex-col shadow-xl mt-[5%] md:mt-0">
-       <header className="flex flex-row flex-wrap items-center justify-between gap-2">
+    <div
+      ref={cardRef}
+      className="glass-panel relative mt-[5%] flex h-auto flex-col shadow-xl md:mt-0"
+    >
+      <header className="flex flex-row flex-wrap items-center justify-between gap-2">
         <h1 className="text-[clamp(1rem,1.2vw,1.25rem)] font-semibold">Live Matches</h1>
         <ChevronsLeftRight
           size={30}
@@ -49,7 +95,7 @@ export default function LiveMatchStats() {
           <div className="flex items-start justify-between gap-4">
             {/* Home */}
             <div className="flex min-w-0 flex-1 flex-col items-center">
-              <div className="relative h-10 w-10  sm:h-18 sm:w-18">
+              <div data-flag className="relative h-10 w-10 sm:h-18 sm:w-18">
                 <Image
                   src={match.homeTeam.flag}
                   alt={match.homeTeam.name}
@@ -100,7 +146,7 @@ export default function LiveMatchStats() {
 
             {/* Away */}
             <div className="flex min-w-0 flex-1 flex-col items-center">
-              <div className="relative h-10 w-10  sm:h-18 sm:w-18">
+              <div data-flag className="relative h-10 w-10 sm:h-18 sm:w-18">
                 <Image
                   src={match.awayTeam.flag}
                   alt={match.awayTeam.name}
