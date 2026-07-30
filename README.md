@@ -29,9 +29,9 @@ This project recreates a dashboard concept **inspired by a design discovered on 
 
 ## MockUp With My Design
 <img width="1536" height="1024" alt="ChatGPT Image Jul 24, 2026, 03_05_02 AM" src="https://github.com/user-attachments/assets/1b3067fb-2876-449e-ba6d-399a3a3206d2" />
-
+---
 ## Tablet Screen Size Preview (Completly Responsive)
-- No Layout Breakdowns por Crashes
+- No Layout Breakdowns or Crashes
 <img width="1920" height="2929" alt="miniFIFA-World-Cup-2026-AI-Dashboard-1784843726261" src="https://github.com/user-attachments/assets/ce1facf3-46e3-40b3-b09d-a899b5007405" />
 
 
